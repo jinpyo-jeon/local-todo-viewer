@@ -1,0 +1,10 @@
+[package]
+name = "local-todo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.31.1", default-features = false, features = ["default_fonts", "glow"] }
+egui_commonmark = { version = "0.20", default-features = false, features = ["pulldown_cmark"] }
+rusqlite = { version = "0.34", features = ["bundled"] }
+notify = "8"

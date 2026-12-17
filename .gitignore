@@ -1,0 +1,8 @@
+# Local task files, snapshot databases and builds stay private by default.
+/*
+!/.gitignore
+!/Cargo.toml
+!/Cargo.lock
+!/src/
+/src/*
+!/src/*.rs
